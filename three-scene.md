@@ -4,5 +4,6 @@ I want to set the background color to blank, using the `renderer.setClearColor (
 
 ![code2](https://i.stack.imgur.com/uVIdm.png)
 ![scene2](https://i.stack.imgur.com/hRQST.png)
+
 I want there is no background color in the scene(scene2), but the model needs to be seen clearly
 
